@@ -1,5 +1,5 @@
 {
-  "version": "0.6.870",
+  "version": "0.6.871",
   "description": "Smart AI-Powered Snippet Manager and Text Expander for desktop",
   "homepage": "https://snipset.belajarcarabelajar.com",
   "license": "Proprietary",
@@ -8,8 +8,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://snipset.belajarcarabelajar.com/api/updater/download/windows-v0.6.870/Snipset_0.6.870_x64-portable.zip",
-      "hash": "3b3c98a6c06d3f33937397d270afbff4898e0ebc7f267cd0de52037cd8a23988"
+      "url": "https://snipset.belajarcarabelajar.com/api/updater/download/windows-v0.6.871/Snipset_0.6.871_x64-portable.zip",
+      "hash": "06b58302befd31d1d6df04e82691657eb37aaf12843035b09ed08646332d1f33"
     }
   },
   "bin": [
